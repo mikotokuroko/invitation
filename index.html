@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dff700">
+  <meta name="description" content="You're invited to Lam’s birthday dinner. Wednesday 9 December 2026, 6 pm in Melbourne. Pick Japanese or Italian and save the date.">
+  <title>Lam’s Birthday Dinner · 9 December</title>
+  <link rel="icon" href="assets/star.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/headline.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <div class="flyer">
+      <header class="mast">
+        <span><i class="asterisk" aria-hidden="true">✳</i> YOU ARE INVITED</span>
+        <span><i class="dot"></i> MELBOURNE, AU</span>
+      </header>
+      <section class="hero" aria-labelledby="title">
+        <div class="headline">
+          <h1 id="title"><span>LAM’S</span> <em>Birthday</em> <span>DINNER</span></h1>
+          <a class="pick" href="#menu">Pick your dinner <b aria-hidden="true">↘</b></a>
+        </div>
+        <div class="art" aria-hidden="true">
+          <svg class="orbit" viewBox="0 0 500 470" fill="none" stroke="currentColor">
+            <g transform="rotate(-23 250 235)" stroke-width="1.25">
+              <ellipse cx="250" cy="235" rx="196" ry="185"/>
+              <ellipse cx="250" cy="235" rx="140" ry="185"/><ellipse cx="250" cy="235" rx="67" ry="185"/>
+              <ellipse cx="250" cy="235" rx="196" ry="48"/><ellipse cx="250" cy="235" rx="196" ry="109"/>
+              <path d="M54 235h392M250 50v370"/><ellipse cx="250" cy="235" rx="245" ry="51" stroke-width="2.6"/>
+            </g>
+          </svg>
+          <img class="cake" src="assets/chrome-cake.png" width="860" height="860" alt="" fetchpriority="high">
+          <span class="twinkle one"></span><span class="twinkle two"></span><span class="twinkle three"></span>
+          <div class="date-seal"><span>DEC</span><strong>09</strong></div>
+        </div>
+      </section>
+      <div class="details">
+        <div><small>WHEN</small><time datetime="2026-12-09T18:00:00+11:00">Wed, 9 Dec 2026</time></div>
+        <div><small>TIME</small><span>6 pm <small>AEDT</small></span></div>
+        <div><small>WHERE</small><span>Melbourne <small>· Venue TBA</small></span></div>
+      </div>
+    </div>
+    <div class="checks" aria-hidden="true"></div>
+    <section class="menu" id="menu" aria-labelledby="menu-heading">
+      <div class="inner">
+        <h2 id="menu-heading" tabindex="-1">What are you <em>craving?</em></h2>
+        <p>Pick your cuisine for the night.</p>
+        <fieldset>
+          <legend class="sr">Choose Japanese or Italian</legend>
+          <label class="option jp"><input type="radio" name="cuisine" value="Japanese"><span class="food">
+            <svg viewBox="0 0 96 66" aria-hidden="true"><g transform="rotate(-13 48 33)" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round"><rect x="12" y="24" width="72" height="32" rx="15" fill="#fff3d9"/><path d="M8 31Q7 13 29 11L67 12Q84 14 89 28L84 35Q69 30 57 33L24 35Q14 35 8 31Z" fill="#fa58a7"/><path d="M23 32q2-12 12-19m4 19q4-11 12-19m4 18q6-12 13-16M27 44l4 2m11-5 4 1m15 5 4-2" fill="none"/></g></svg>
+          </span><strong>Japanese</strong><span class="selector" aria-hidden="true"></span></label>
+          <label class="option it"><input type="radio" name="cuisine" value="Italian"><span class="food">
+            <svg viewBox="0 0 96 66" aria-hidden="true"><g transform="rotate(-13 48 33)" stroke="currentColor" stroke-width="2.7" stroke-linejoin="round"><path d="m9 10 7 2 2-4 25 16q5 4 10 0L78 8l2 5 7-3-2 9 4 4-4 6 4 6-4 6 3 10-7-2-3 7-25-14q-6-5-11 0L18 56l-3-7-7 2 3-10-4-6 4-6-3-6 4-4Z" fill="#efca62"/><path d="m20 21 19 9m-18 9 18-5m16-4 18-9m-18 14 17 5m-31-13q6 6 2 12m9-12q-5 7-1 12" fill="none"/></g></svg>
+          </span><strong>Italian</strong><span class="selector" aria-hidden="true"></span></label>
+        </fieldset>
+        <div class="ending"><span class="note" role="status" id="note">See you at six! <i>— Lam</i></span><a class="calendar" id="calendar" href="birthday.ics" download="lams-birthday-dinner.ics">Add to calendar <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+  </main>
+  <script src="invite.js"></script>
+</body>
+</html>

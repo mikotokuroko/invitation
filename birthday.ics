@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lam//Birthday Dinner//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lams-birthday-20261209@mikotokuroko.github.io
+DTSTAMP:20261207T000000Z
+DTSTART:20261209T070000Z
+SUMMARY:Lam’s Birthday Dinner
+LOCATION:Melbourne\, venue to be confirmed
+DESCRIPTION:Birthday dinner with Lam. Venue to be confirmed.
+END:VEVENT
+END:VCALENDAR
